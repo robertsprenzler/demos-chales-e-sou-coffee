@@ -1,0 +1,37 @@
+.catalog-page { background:#f6f0e6; color:#2e231e; }
+.catalog-page .top {position:relative; background:#231813;}
+.catalog-page nav [aria-current="page"] {color:#f0bb82;text-decoration:underline;text-underline-offset:.4em;}
+.catalog-intro {background:#231813;color:#fff5e5;}
+.catalog-intro-inner {display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:clamp(30px,8vw,140px);padding-top:clamp(35px,4.5vw,75px);padding-bottom:clamp(35px,4.5vw,75px);}
+.catalog-copy h1 {font:400 clamp(4.3rem,8vw,9.1rem)/.95 var(--serif);letter-spacing:-.045em;margin:18px 0;}
+.catalog-copy h1 em {color:#edc098;}
+.catalog-copy>p:not(.kicker) {max-width:37ch;color:#ebdcd0;font-size:clamp(1rem,1.3vw,1.2rem);}
+.catalog-scroll {display:inline-flex;margin-top:24px;min-height:44px;align-items:center;border-bottom:1px solid #b3896c;color:#f2c59b;}
+.catalog-cover {position:relative;aspect-ratio:1.3;max-height:435px;background:#e2d8cc;overflow:hidden;border-radius:48% 48% 4px 4px;}
+.catalog-cover img {height:100%;width:100%;display:block;object-fit:cover;}
+.collection {padding-block:clamp(52px,6vw,100px) clamp(64px,8vw,120px);}
+.collection-heading {display:flex;align-items:baseline;gap:20px;justify-content:space-between;margin-bottom:26px;}
+.collection-heading h2 {font:400 clamp(2.5rem,4.5vw,5rem)/.98 var(--serif);letter-spacing:-.035em;}
+.collection-heading p,.product p {color:#68594c;}
+.filters {display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px;}
+.filters button {padding:8px 18px;min-height:42px;border-radius:30px;border:1px solid #b9a899;background:transparent;color:#45352a;}
+.filters button:hover,.filters button[aria-pressed="true"] {background:#32231c;color:#fff6e9;border-color:#32231c;}
+.products {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(15px,2.2vw,36px);}
+.accessory-range {grid-template-columns:repeat(2,minmax(0,1fr));}
+.product {display:flex;flex-direction:column;min-width:0;}
+.product[hidden] {display:none;}
+.product-photo {width:100%;aspect-ratio:1/1;overflow:hidden;display:block;background:white;}
+.product-photo img {display:block;width:100%;height:100%;object-fit:contain;transition:transform .5s ease;}
+.product-photo:hover img {transform:scale(1.045);}
+.accessory-range .product-photo {aspect-ratio:1.35/1;background:#f0e6d8;}
+.accessory-range .product-photo img {object-fit:cover;}
+.product-meta {display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:space-between;margin:18px 0 8px;color:#735943;font-size:.84rem;}
+.product h3 {font:400 clamp(1.9rem,2.4vw,2.7rem)/1.03 var(--serif);letter-spacing:-.025em;}
+.product p {font-size:1rem;line-height:1.48;margin:12px 0 20px;}
+.purchase {display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:space-between;align-items:center;padding:12px 0;margin-top:auto;border-top:1px solid #d3c4b5;}
+.purchase small {font-weight:400;color:#5d5046;font-size:.85rem;}
+.purchase a {color:#5d371f;font-size:.9rem;text-decoration:underline;text-underline-offset:4px;padding:8px 0;}
+@media (max-width:980px){.coffee-range{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px;}}
+@media (max-width:695px){.catalog-intro-inner{grid-template-columns:minmax(0,1fr);gap:22px;}.catalog-cover{height:210px;width:100%;aspect-ratio:auto;border-radius:100px 100px 4px 4px;}.catalog-cover img{object-fit:contain;background:#fff;}.catalog-copy h1{font-size:clamp(3.4rem,14vw,5.4rem);}.catalog-copy>p:not(.kicker){max-width:46ch;}.catalog-scroll{margin-top:9px;}.collection-heading p{white-space:nowrap;font-size:.86rem;}.filters button{padding-inline:14px;}.collection-heading{align-items:end;}.products{gap:28px 14px;}.product-meta{gap:3px 10px;}.purchase{align-items:flex-start;}.accessory-range .product-photo{aspect-ratio:1;}}
+@media(max-width:495px){.products{grid-template-columns:1fr;gap:34px;}.product-photo,.accessory-range .product-photo{aspect-ratio:1.45;}.product-photo img{object-fit:contain;}.accessory-range .product-photo img{object-fit:cover;}.product h3{font-size:2.45rem;}.collection-heading h2{max-width:10ch;}}
+@media(prefers-reduced-motion:reduce){.product-photo img{transition:none;}}
